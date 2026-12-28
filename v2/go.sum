@@ -2,10 +2,14 @@ github.com/AdaLogics/go-fuzz-headers v0.0.0-20240806141605-e8a1dd7889d6 h1:He8af
 github.com/AdaLogics/go-fuzz-headers v0.0.0-20240806141605-e8a1dd7889d6/go.mod h1:8o94RPi1/7XTJvwPpRSzSUedZrtlirdB3r9Z20bi2f8=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
 github.com/cespare/xxhash/v2 v2.3.0/go.mod h1:VGX0DQ3Q6kWi7AoAeZDth3/j3BFtOZR5XLFGgcrjCOs=
-github.com/containerd/containerd/v2 v2.4.3 h1:5JQkoBtUy2fZ0STEQaGAh7OkdlbyF6YqXK+Mf9bpUNg=
-github.com/containerd/containerd/v2 v2.4.3/go.mod h1:Q0lyLjgnEgHApswwc51uUkJtTsBqCp6U/BB4xYqjW2M=
+github.com/containerd/callscreen v0.1.0 h1:qdPY9fpji4OTaoPINJvAmOE3SDu9O6963JQamMfk/WI=
+github.com/containerd/callscreen v0.1.0/go.mod h1:zhpfHayAWKyGFcfp0aV1qqOe+XZfAkx41QXtdMu6gn0=
+github.com/containerd/containerd/v2 v2.4.4 h1:RhTR+N7HsMtuxnsS8JhJwYAyXCk0Fa+SWMoTzv5SnR4=
+github.com/containerd/containerd/v2 v2.4.4/go.mod h1:t2YJTB/znOA5k700zvXn0c7osbSgByBCkQqFgONnS2c=
 github.com/containerd/errdefs v1.0.0 h1:tg5yIfIlQIrxYtu9ajqY42W3lpS19XqdxRQeEwYG8PI=
 github.com/containerd/errdefs v1.0.0/go.mod h1:+YBYIdtsnF4Iw6nWZhJcqGSg/dwvV7tyJ/kCkyJ2k+M=
+github.com/containerd/errdefs/pkg v0.3.0 h1:9IKJ06FvyNlexW690DXuQNx2KA2cUJXx151Xdx3ZPPE=
+github.com/containerd/errdefs/pkg v0.3.0/go.mod h1:NJw6s9HwNuRhnjJhM7pylWwMyAkmCQvQ4GpJHEqRLVk=
 github.com/containerd/log v0.2.0 h1:BewD/umNgVnoczglOpX8eRMyEy5t5iPlu5AIpnWDONc=
 github.com/containerd/log v0.2.0/go.mod h1:/M7L7CXKcPTfNC74XzaK+5H5KbO5+4lJVpuVI6vRLoM=
 github.com/containerd/log/otel v0.1.0 h1:Az5rFFo0+c4v2yC8ROR63sWsZpKl/vhtUnUhqLSpE6U=
