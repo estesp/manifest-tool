@@ -1,16 +1,21 @@
 # github.com/cespare/xxhash/v2 v2.3.0
 ## explicit; go 1.11
 github.com/cespare/xxhash/v2
-# github.com/containerd/containerd/v2 v2.4.3
+# github.com/containerd/callscreen v0.1.0
+## explicit; go 1.25.0
+github.com/containerd/callscreen
+# github.com/containerd/containerd/v2 v2.4.4
 ## explicit; go 1.26.3
 github.com/containerd/containerd/v2/core/content
 github.com/containerd/containerd/v2/core/images
+github.com/containerd/containerd/v2/core/internal/traversal
 github.com/containerd/containerd/v2/core/remotes
 github.com/containerd/containerd/v2/core/remotes/docker
 github.com/containerd/containerd/v2/core/remotes/docker/auth
 github.com/containerd/containerd/v2/core/remotes/errors
 github.com/containerd/containerd/v2/core/transfer
 github.com/containerd/containerd/v2/internal/lazyregexp
+github.com/containerd/containerd/v2/internal/netpolicy
 github.com/containerd/containerd/v2/internal/randutil
 github.com/containerd/containerd/v2/pkg/archive/compression
 github.com/containerd/containerd/v2/pkg/filters
@@ -163,6 +168,9 @@ go.opentelemetry.io/otel/trace
 go.opentelemetry.io/otel/trace/embedded
 go.opentelemetry.io/otel/trace/internal/telemetry
 go.opentelemetry.io/otel/trace/noop
+# golang.org/x/net v0.60.0
+## explicit; go 1.26.0
+golang.org/x/net/idna
 # golang.org/x/sync v0.25.0
 ## explicit; go 1.26.0
 golang.org/x/sync/errgroup
@@ -172,6 +180,12 @@ golang.org/x/sync/semaphore
 golang.org/x/sys/execabs
 golang.org/x/sys/unix
 golang.org/x/sys/windows
+# golang.org/x/text v0.42.0
+## explicit; go 1.26.0
+golang.org/x/text/secure/bidirule
+golang.org/x/text/transform
+golang.org/x/text/unicode/bidi
+golang.org/x/text/unicode/norm
 # google.golang.org/genproto/googleapis/rpc v0.0.0-20260928230214-8a89bd6388cc
 ## explicit; go 1.26.0
 google.golang.org/genproto/googleapis/rpc/status
